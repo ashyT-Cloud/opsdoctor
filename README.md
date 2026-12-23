@@ -1,6 +1,3 @@
-cd ~/projects/opsdoctor
-
-cat > README.md <<'EOF'
 # OpsDoctor
 
 A lightweight Linux system diagnostic CLI built with Bash.
